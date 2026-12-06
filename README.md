@@ -44,3 +44,11 @@ Email: consignarowella@gmail.com
 
 ## Purpose
 This portfolio was created as a final project to demonstrate my understanding of HTML, CSS, JavaScript, JSON data handling, and responsive web design.
+
+## Project Links
+
+**GitHub Repository:**  
+https://github.com/rowellaconsigna/Consigna_Rowella_CSFV1
+
+**Live Website:**  
+https://rowellaconsigna.github.io/Consigna_Rowella_CSFV1/
