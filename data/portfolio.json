@@ -1,0 +1,113 @@
+
+{
+  "personalInfo": {
+    "name": "Rowella J. Consigna",
+    "nickname": "Ella",
+    "role": "Aspiring Frontend Developer",
+    "tagline": "Creating clean, responsive, and user-friendly web experiences.",
+    "aboutHeading": "An IT student who loves building things for the web.",
+    "heroIntro": "I'm an aspiring",
+    "heroWelcome": "Welcome to my portfolio",
+    "typingRoles": [
+      "Frontend Developer",
+      "Web Developer",
+      "UI/UX Enthusiast"
+    ],
+    "about": "I am an Information Technology student at Caraga State University – Main Campus. I enjoy learning about web development, designing user interfaces, and exploring technologies that help create useful and meaningful digital experiences. I am continuously developing my technical skills through academic activities and personal projects.",
+    "profileImage": "images/profile.jpg",
+    "email": "consignarowella@gmail.com"
+  },
+  "socialLinks": [
+    {
+      "platform": "GitHub",
+      "url": "https://github.com/rowellaconsigna"
+    },
+    {
+      "platform": "Facebook",
+      "url": "https://www.facebook.com/rowella.consigna"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Frontend Development",
+      "items": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    },
+    {
+      "category": "Backend Development",
+      "items": [
+        "Java",
+        "MySQL",
+        "Python"
+      ]
+    },
+    {
+      "category": "Design and Tools",
+      "items": [
+        "Figma",
+        "Canva",
+        "Git and GitHub"
+      ]
+    }
+  ],
+  "softSkills": [
+    "Problem Solving",
+    "Teamwork",
+    "Communication",
+    "Time Management",
+    "Adaptability",
+    "Attention to Detail"
+  ],
+  "education": [
+    {
+      "school": "Caraga State University – Main Campus",
+      "degree": "Bachelor of Science in Information Technology",
+      "period": "2024–2028",
+      "status": "Currently Studying"
+    },
+    {
+      "school": "Merchant Marine Academy of Caraga, Inc.",
+      "degree": "Accountancy, Business, and Management (ABM)",
+      "period": "2023–2024",
+      "status": "Graduated"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Library Management System",
+      "description": "A library management system designed to organize library resources and help manage book records and related information.",
+      "image": "images/project1.jpg",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "link": "https://www.figma.com/design/L2npisYLNCb6zAnxsuteSo/web?node-id=0-1&p=f&t=2LqJuK12SKi7fhTA-0"
+    },
+    {
+      "title": "Mining Equipment Management System",
+      "description": "A team-based system project for managing mining equipment information and related records. My assigned contribution focuses on API development planning, security, deployment, and testing.",
+      "image": "images/project4.jpg",
+      "technologies": [
+        "Backend API",
+        "JWT",
+        "Role-Based Access Control"
+      ],
+      "link": "https://github.com/andreamarxcago-ai/Mining-Equipment-Management-System.git"
+    },
+    {
+      "title": "Room Reservation System",
+      "description": "A web-based Room Reservation System developed to manage room reservation records. It uses a structured backend with database configuration, user management, and reservation handling.",
+      "image": "images/project5.jpg",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "link": "https://github.com/rowellaconsigna/Room-Reservation-System.git"
+    }
+  ]
+}

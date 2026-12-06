@@ -1,0 +1,568 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Rowella J. Consigna's personal portfolio website.">
+    <meta name="theme-color" content="#3B2925">
+
+    <title>Rowella J. Consigna | E-Portfolio</title>
+
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- PRELOADER -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-logo">Ella<span>.</span></div>
+        <div class="preloader-bar">
+            <span></span>
+        </div>
+    </div>
+
+    <!-- SCROLL PROGRESS -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- NAVIGATION -->
+    <header class="navbar" id="navbar">
+
+        <a href="#home" class="logo">Ella<span>.</span></a>
+
+        <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+            <a href="#contact" class="nav-cta">Contact Me</a>
+        </nav>
+
+        <div class="nav-actions">
+
+            <button
+                class="theme-toggle"
+                id="themeToggle"
+                type="button"
+                aria-label="Switch to light mode"
+                title="Switch theme"
+            >
+                <span aria-hidden="true">☼</span>
+            </button>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                type="button"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="navLinks"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+    </header>
+
+
+    <!-- PAGE DOTS -->
+    <nav class="page-dots" id="pageDots" aria-label="Section navigation">
+        <a href="#home" class="active" data-label="Home" aria-label="Home"></a>
+        <a href="#about" data-label="About" aria-label="About"></a>
+        <a href="#skills" data-label="Skills" aria-label="Skills"></a>
+        <a href="#projects" data-label="Projects" aria-label="Projects"></a>
+        <a href="#education" data-label="Education" aria-label="Education"></a>
+        <a href="#contact" data-label="Contact" aria-label="Contact"></a>
+    </nav>
+
+
+    <main>
+
+        <!-- JSON LOADING AND ERROR MESSAGES -->
+        <div
+            id="loadingMessage"
+            class="loading-message"
+            role="status"
+            aria-live="polite"
+        >
+            Loading portfolio...
+        </div>
+
+        <div
+            id="errorMessage"
+            class="error-message"
+            role="alert"
+            hidden
+        >
+            Sorry, something went wrong while loading the portfolio.
+            Please refresh the page and try again.
+        </div>
+
+
+        <!-- HOME / HERO -->
+        <section class="hero" id="home">
+
+            <div class="glow glow-one"></div>
+            <div class="glow glow-two"></div>
+            <div class="grid-bg"></div>
+
+            <div class="hero-container">
+
+                <div class="hero-content">
+
+                    <div class="availability reveal">
+                        <span class="status-dot"></span>
+                        <span id="heroWelcome">Loading...</span>
+                    </div>
+
+                    <h1 class="reveal" data-delay="1">
+                        Hello, I'm <br>
+                        <span class="highlight" id="heroName">Ella</span>
+                    </h1>
+
+                    <h2 class="reveal" data-delay="2">
+                        <span id="heroIntro">Loading...</span>
+                        <span class="typing-text" id="typingText"></span>
+                        <span class="cursor">|</span>
+                    </h2>
+
+                    <p
+                        class="hero-description reveal"
+                        id="heroTagline"
+                        data-delay="3"
+                    >
+                        Loading introduction...
+                    </p>
+
+                    <div class="hero-buttons reveal" data-delay="4">
+
+                        <a href="#projects" class="btn btn-primary">
+                            View My Projects <span>→</span>
+                        </a>
+
+                        <a href="#contact" class="btn btn-outline">
+                            Let's Talk
+                        </a>
+
+                    </div>
+
+                    <div
+                        class="social-links reveal"
+                        id="heroSocialLinks"
+                        data-delay="5"
+                    >
+                        <!-- Social links are generated from portfolio.json -->
+                    </div>
+
+                </div>
+
+
+                <div class="hero-image reveal reveal-zoom" data-delay="2">
+
+                    <div class="image-glow"></div>
+                    <div class="orbit"></div>
+
+                    <div class="profile-frame">
+                        <img
+                            id="profileImage"
+                            src="images/profile-placeholder.svg"
+                            alt="Portfolio profile photo"
+                            width="400"
+                            height="500"
+                        >
+                    </div>
+
+                </div>
+
+            </div>
+
+            <a href="#about" class="scroll-indicator">
+                <span class="mouse">
+                    <span class="wheel"></span>
+                </span>
+                Scroll to explore
+            </a>
+
+        </section>
+
+
+        <!-- ABOUT -->
+        <section class="section about" id="about">
+
+            <div class="container">
+
+                <div class="section-header reveal">
+
+                    <span class="section-tag">01 — About Me</span>
+
+                    <h2 class="section-title">
+                        Getting to know <span class="highlight">me</span>
+                    </h2>
+
+                </div>
+
+
+                <div class="about-grid">
+
+                    <div class="about-image reveal reveal-left">
+
+                        <div class="about-img-wrap">
+                            <img
+                                src="images/about.svg"
+                                alt="Workspace illustration"
+                                loading="lazy"
+                            >
+                        </div>
+
+                    </div>
+
+
+                    <div class="about-text reveal reveal-right">
+
+                        <h3 id="aboutHeading">
+                            Loading introduction...
+                        </h3>
+
+                        <p id="aboutDescription">
+                            Loading introduction...
+                        </p>
+
+                        <ul class="about-info" id="aboutInfo">
+                            <!-- Personal information is generated from JSON -->
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SKILLS -->
+        <section class="section skills" id="skills">
+
+            <div class="container">
+
+                <div class="section-header reveal">
+
+                    <span class="section-tag">02 — Skills</span>
+
+                    <h2 class="section-title">
+                        What I <span class="highlight">work with</span>
+                    </h2>
+
+                    <p class="section-subtitle">
+                        Technologies and tools I use to bring ideas to life.
+                    </p>
+
+                </div>
+
+
+                <div class="skills-grid" id="skillsGrid">
+                    <!-- Skill categories and items are generated from JSON -->
+                </div>
+
+
+                <div class="soft-skills reveal">
+
+                    <h3>Soft Skills</h3>
+
+                    <div class="tags" id="softSkillsTags">
+                        <!-- Soft skills are generated from JSON -->
+                    </div>
+
+                </div>
+
+
+                <div class="marquee" aria-hidden="true">
+
+                    <div class="marquee-track" id="skillsMarquee">
+                        <!-- Marquee items are generated from JSON -->
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECTS -->
+        <section class="section projects" id="projects">
+
+            <div class="container">
+
+                <div class="section-header reveal">
+
+                    <span class="section-tag">03 — Projects</span>
+
+                    <h2 class="section-title">
+                        Things I've <span class="highlight">worked on</span>
+                    </h2>
+
+                    <p class="section-subtitle">
+                        A selection of academic and personal projects.
+                    </p>
+
+                </div>
+
+
+                <div class="filter-buttons reveal" id="filterButtons">
+
+                    <button
+                        class="filter-btn active"
+                        data-filter="all"
+                        type="button"
+                    >
+                        All
+                    </button>
+
+                    <button
+                        class="filter-btn"
+                        data-filter="web"
+                        type="button"
+                    >
+                        Web
+                    </button>
+
+                    <button
+                        class="filter-btn"
+                        data-filter="system"
+                        type="button"
+                    >
+                        Systems
+                    </button>
+
+                    <button
+                        class="filter-btn"
+                        data-filter="design"
+                        type="button"
+                    >
+                        UI/UX
+                    </button>
+
+                </div>
+
+
+                <div class="projects-grid" id="projectsGrid">
+                    <!-- Project cards are generated from portfolio.json -->
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EDUCATION -->
+        <section class="section education" id="education">
+
+            <div class="container">
+
+                <div class="section-header reveal">
+
+                    <span class="section-tag">04 — Education</span>
+
+                    <h2 class="section-title">
+                        My <span class="highlight">journey</span>
+                    </h2>
+
+                    <p class="section-subtitle">
+                        My academic background and educational journey.
+                    </p>
+
+                </div>
+
+
+                <div class="timeline" id="educationTimeline">
+                    <!-- Education entries are generated from portfolio.json -->
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+        <section class="section contact" id="contact">
+
+            <div class="container">
+
+                <div class="section-header reveal">
+
+                    <span class="section-tag">05 — Contact</span>
+
+                    <h2 class="section-title">
+                        Let's <span class="highlight">connect</span>
+                    </h2>
+
+                    <p class="section-subtitle">
+                        Have a question or want to connect? Feel free to reach out.
+                    </p>
+
+                </div>
+
+
+                <div class="contact-grid">
+
+                    <div
+                        class="contact-info reveal reveal-left"
+                        id="contactInfo"
+                    >
+                        <!-- Contact details and social links are generated from JSON -->
+                    </div>
+
+
+                    <form
+                        class="contact-form reveal reveal-right"
+                        id="contactForm"
+                    >
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+
+                                <input
+                                    type="text"
+                                    id="name"
+                                    name="name"
+                                    placeholder=" "
+                                    autocomplete="name"
+                                    required
+                                >
+
+                                <label for="name">Your Name</label>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    placeholder=" "
+                                    autocomplete="email"
+                                    required
+                                >
+
+                                <label for="email">Your Email</label>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <input
+                                type="text"
+                                id="subject"
+                                name="subject"
+                                placeholder=" "
+                                required
+                            >
+
+                            <label for="subject">Subject</label>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <textarea
+                                id="message"
+                                name="message"
+                                rows="5"
+                                placeholder=" "
+                                required
+                            ></textarea>
+
+                            <label for="message">Your Message</label>
+
+                        </div>
+
+
+                        <button
+                            type="submit"
+                            class="btn btn-primary btn-full"
+                        >
+                            Send Message <span>→</span>
+                        </button>
+
+                        <p
+                            class="form-status"
+                            id="formStatus"
+                            role="status"
+                            aria-live="polite"
+                        ></p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container footer-inner">
+
+            <a href="#home" class="logo">
+                Ella<span>.</span>
+            </a>
+
+            <nav class="footer-links" aria-label="Footer navigation">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#education">Education</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <p>
+                © <span id="year"></span>
+                <span id="footerName">Rowella J. Consigna</span>.
+                All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- BACK TO TOP -->
+    <a
+        href="#home"
+        class="back-to-top"
+        id="backToTop"
+        aria-label="Back to top"
+    >
+        ↑
+    </a>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
