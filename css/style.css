@@ -839,6 +839,9 @@ textarea {
 }
 
 .about-img-wrap {
+    width: 65%;
+    max-width: 320px;
+    margin: 0 auto;
     border-radius: 22px;
     overflow: hidden;
     border: 1px solid var(--border-strong);
@@ -847,6 +850,8 @@ textarea {
 
 .about-img-wrap img {
     width: 100%;
+    height: auto;
+    display: block;
     transition: transform 0.8s var(--ease);
 }
 
