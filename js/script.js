@@ -506,6 +506,7 @@ function renderProjects(projects) {
 }
 
 
+
 // EDUCATION
 
 function renderEducation(education) {
@@ -537,12 +538,15 @@ function renderEducation(education) {
                     <h4>${escapeHTML(item.school)}</h4>
 
                     <p>${escapeHTML(item.status)}</p>
+
+                    <p>${escapeHTML(item.description || "")}</p>
                 </div>
 
             </article>
         `;
     }).join("");
 }
+
 
 
 // CONTACT INFORMATION

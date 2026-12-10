@@ -66,13 +66,15 @@
       "school": "Caraga State University – Main Campus",
       "degree": "Bachelor of Science in Information Technology",
       "period": "2024–2028",
-      "status": "Currently Studying"
+      "status": "Currently Studying",
+      "description": "A program focused on information technology, including programming, web development, database management, and information systems."
     },
     {
       "school": "Merchant Marine Academy of Caraga, Inc.",
       "degree": "Accountancy, Business, and Management (ABM)",
       "period": "2023–2024",
-      "status": "Graduated"
+      "status": "Graduated",
+      "description": "Completed the Accountancy, Business, and Management strand, gaining foundational knowledge in business, accounting, and management."
     }
   ],
   "projects": [
