@@ -92,7 +92,7 @@
     {
       "title": "Mining Equipment Management System",
       "description": "A team-based system project for managing mining equipment information and related records. My assigned contribution focuses on API development planning, security, deployment, and testing.",
-      "image": "images/project4.jpg",
+      "image": "images/project2.jpg",
       "technologies": [
         "Backend API",
         "JWT",
@@ -103,7 +103,7 @@
     {
       "title": "Room Reservation System",
       "description": "A web-based Room Reservation System developed to manage room reservation records. It uses a structured backend with database configuration, user management, and reservation handling.",
-      "image": "images/project5.jpg",
+      "image": "images/project3.jpg",
       "technologies": [
         "HTML",
         "CSS",
