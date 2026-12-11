@@ -910,55 +910,6 @@ function initializeProjectFilter() {
 }
 
 
-// CONTACT FORM
-
-const contactForm = getElement("contactForm");
-const formStatus = getElement("formStatus");
-
-if (contactForm) {
-    contactForm.addEventListener("submit", function (event) {
-        event.preventDefault();
-
-        const name =
-            contactForm.querySelector('[name="name"]')?.value.trim() || "";
-
-        const email =
-            contactForm.querySelector('[name="email"]')?.value.trim() || "";
-
-        const subject =
-            contactForm.querySelector('[name="subject"]')?.value.trim() || "";
-
-        const message =
-            contactForm.querySelector('[name="message"]')?.value.trim() || "";
-
-        const myEmail = portfolioData?.personalInfo?.email;
-
-        if (!myEmail) {
-            if (formStatus) {
-                formStatus.textContent = "Email address is unavailable.";
-            }
-
-            return;
-        }
-
-        const body = message + "\n\n— " + name + " (" + email + ")";
-
-        const mailto =
-            "mailto:" + myEmail +
-            "?subject=" + encodeURIComponent(subject) +
-            "&body=" + encodeURIComponent(body);
-
-        if (formStatus) {
-            formStatus.textContent =
-                "Thank you, " + name + "! Your email app should open now.";
-        }
-
-        window.location.href = mailto;
-
-        contactForm.reset();
-    });
-}
-
 
 // BACK TO TOP
 
